@@ -1,16 +1,14 @@
-## Hi there 👋
+# Sazzadul Islam — Data Engineer & Data Scientist
 
-<!--
-**sazzadulislam352/sazzadulislam352** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Engineer at UpSkill Consultancy (Baltimore, MD). I build data pipelines and analytics with Python, SQL, Power BI and Tableau.
 
-Here are some ideas to get you started:
+- MS Big Data Analytics, Bay Atlantic University (GPA 3.94, Summa Cum Laude)
+- 8 published research papers, 165+ citations, h-index 5 — ML for finance (credit risk, AML/KYC) and healthcare AI
+- CompTIA Data+
+- LinkedIn: linkedin.com/in/sazzadul-islam
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured projects
+
+- sql-data-warehouse — SQL data warehouse with ETL scripts and a star-schema model
+- python-etl-pipeline — Python ETL pipeline: extract from files/APIs, transform with pandas, load to SQL
+- powerbi-sales-dashboard — sales analytics dataset + Power BI dashboard documentation
